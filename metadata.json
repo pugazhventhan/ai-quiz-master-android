@@ -1,0 +1,6 @@
+{
+  "name": "AI Quiz Master",
+  "description": "Mobile-first AI Quiz App with Gemini Quiz Generator, Real-time Multiplayer Buzzer Rooms, User Profiles & Analytics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
